@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dominó Republic — Play Caribbean Dominoes &amp; Global Rankings | SLH Apps</title>
+  <meta name="description" content="Play Dominó Republic free on iOS and Android. Challenge friends worldwide in Dominican Republic, Puerto Rico, Latino, and Individual modes, and climb the global player rankings." />
+  <meta name="theme-color" content="#0B101B" />
+  <meta property="og:title" content="Dominó Republic — Caribbean Dominoes for iOS &amp; Android" />
+  <meta property="og:description" content="Play classic dominoes with friends anywhere in the world and compete on the official Dominó Republic global leaderboard." />
+  <meta property="og:image" content="./assets/images/mobile-logo.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="./assets/images/mobile-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-blue"></div>
+    <div class="orb orb-gold"></div>
+    <div class="orb orb-indigo"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Dominó Republic Home">
+        <img src="./assets/images/mobile-logo.png" alt="Dominó Republic Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Dominó <span>Republic</span></span>
+          <span class="brand-sub">by SLH Apps</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#rankings" class="nav-link nav-link-highlight" data-i18n="nav.rankings">
+          <span class="live-dot" aria-hidden="true"></span>
+          Rankings
+        </a>
+        <a href="#modes" class="nav-link" data-i18n="nav.modes">Game Modes</a>
+        <a href="#features" class="nav-link" data-i18n="nav.features">Features</a>
+        <a href="#gallery" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+        <a href="#download" class="nav-link" data-i18n="nav.download">Download</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <a href="#download" class="btn btn-primary btn-sm" data-i18n="nav.cta">Play Free</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav">
+        <a href="#rankings" class="mobile-link" data-i18n="nav.rankings">Rankings</a>
+        <a href="#modes" class="mobile-link" data-i18n="nav.modes">Game Modes</a>
+        <a href="#features" class="mobile-link" data-i18n="nav.features">Features</a>
+        <a href="#gallery" class="mobile-link" data-i18n="nav.gallery">Gallery</a>
+        <a href="#download" class="mobile-link" data-i18n="nav.download">Download</a>
+        <div class="mobile-drawer-footer">
+          <a href="https://apps.apple.com/us/app/domino-republic/id1484277118?ls=1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.SLH.DominoRepublic" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">Google Play</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <span class="pill-dot"></span>
+            <span data-i18n="hero.badge">Free on iOS &amp; Android · Cross-Platform Multiplayer</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n-html="hero.title">
+            Slam the Table.<br />Rule the <span class="text-gradient">Dominoes</span> World.
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Play authentic Dominican, Puerto Rican, and Latino dominoes with friends anywhere in the world—anytime. Customize your tiles, join private tables, and climb the official global rankings.
+          </p>
+
+          <div class="hero-stores">
+            <a href="https://apps.apple.com/us/app/domino-republic/id1484277118?ls=1" target="_blank" rel="noopener noreferrer" class="store-btn" aria-label="Download Dominó Republic on the App Store">
+              <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+              </svg>
+              <span class="store-copy">
+                <small data-i18n="store.iosSmall">Download on the</small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+
+            <a href="https://play.google.com/store/apps/details?id=com.SLH.DominoRepublic" target="_blank" rel="noopener noreferrer" class="store-btn" aria-label="Get Dominó Republic on Google Play">
+              <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+              </svg>
+              <span class="store-copy">
+                <small data-i18n="store.androidSmall">Get it on</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+
+            <a href="#rankings" class="btn btn-ghost-gold" data-i18n="hero.rankingsCta">
+              View Rankings →
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="stat-val" id="heroRankedCount">48.2K+</span>
+              <span class="stat-label" data-i18n="hero.stat1">Ranked Players</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <span class="stat-val">4</span>
+              <span class="stat-label" data-i18n="hero.stat2">Regional Modes</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <span class="stat-val">iOS &amp; Android</span>
+              <span class="stat-label" data-i18n="hero.stat3">Cross-Play</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-stage">
+            <div class="stage-glow"></div>
+            <img src="./assets/images/image0061.png" alt="Dominó Republic gameplay and multiplayer lobby on two smartphones" class="hero-mockup" />
+
+            <!-- Floating Live Rank Badge -->
+            <div class="floating-card floating-rank">
+              <div class="floating-icon">🏆</div>
+              <div>
+                <div class="floating-label" data-i18n="hero.topPlayerLabel">#1 Global Leader</div>
+                <div class="floating-value" id="heroTopPlayer">🇩🇴 ElCapicuaRD · 2,485 PTS</div>
+              </div>
+            </div>
+
+            <!-- Floating Domino Tile Badge -->
+            <div class="floating-card floating-tile" aria-hidden="true">
+              <div class="mini-domino">
+                <div class="domino-half">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="domino-bar"></div>
+                <div class="domino-half">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="floating-tile-text">
+                <strong>Doble Seis</strong>
+                <span>Capicúa Ready</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Player Rankings Section -->
+    <section class="section rankings-section" id="rankings">
+      <div class="container">
+        <div class="section-header rankings-header">
+          <div>
+            <span class="section-kicker" data-i18n="rankings.kicker">Official Leaderboard</span>
+            <h2 class="section-title" data-i18n="rankings.title">Global Player Rankings</h2>
+            <p class="section-desc" data-i18n="rankings.desc">
+              Track the top Dominó Republic players across iOS and Android. Filter by regional ruleset, timeframe, or search for your friends.
+            </p>
+          </div>
+          <div class="season-card">
+            <div class="season-pill">
+              <span class="live-dot"></span>
+              <span id="seasonName">Season 12 — Caribbean Cup</span>
+            </div>
+            <div class="season-meta">
+              <span data-i18n="rankings.synced">Last synced:</span>
+              <strong id="lastUpdated">Today</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Top 3 Podium -->
+        <div class="podium-grid" id="podiumGrid" aria-label="Top 3 Players">
+          <!-- Populated dynamically by app.js -->
+        </div>
+
+        <!-- Leaderboard Controls -->
+        <div class="leaderboard-panel">
+          <div class="lb-controls">
+            <div class="mode-tabs" role="tablist" aria-label="Filter by game mode">
+              <button type="button" class="mode-tab active" data-mode="all" role="tab" aria-selected="true" data-i18n="modes.all">All Modes</button>
+              <button type="button" class="mode-tab" data-mode="rd" role="tab" aria-selected="false">🇩🇴 Rep. Dominicana</button>
+              <button type="button" class="mode-tab" data-mode="pr" role="tab" aria-selected="false">🇵🇷 Puerto Rico</button>
+              <button type="button" class="mode-tab" data-mode="latino" role="tab" aria-selected="false">🌎 Latino</button>
+              <button type="button" class="mode-tab" data-mode="individual" role="tab" aria-selected="false" data-i18n="modes.individual">Solo / Individual</button>
+            </div>
+
+            <div class="lb-filters">
+              <div class="search-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="search" id="playerSearch" placeholder="Search player or #tag..." data-i18n-placeholder="rankings.searchPlaceholder" aria-label="Search players" />
+              </div>
+
+              <select id="timeframeFilter" class="filter-select" aria-label="Timeframe">
+                <option value="all" data-i18n="rankings.allTime">All-Time</option>
+                <option value="monthly" data-i18n="rankings.monthly">This Month</option>
+                <option value="weekly" data-i18n="rankings.weekly">This Week</option>
+              </select>
+
+              <select id="platformFilter" class="filter-select" aria-label="Platform">
+                <option value="all" data-i18n="rankings.allPlatforms">iOS &amp; Android</option>
+                <option value="ios">iOS Only</option>
+                <option value="android">Android Only</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Rankings Table -->
+          <div class="table-wrap">
+            <table class="rankings-table">
+              <thead>
+                <tr>
+                  <th class="col-rank" data-i18n="table.rank">Rank</th>
+                  <th class="col-player" data-i18n="table.player">Player</th>
+                  <th class="col-mode" data-i18n="table.mode">Specialty</th>
+                  <th class="col-platform" data-i18n="table.platform">Platform</th>
+                  <th class="col-wins sortable" data-sort="wins" data-i18n="table.wins">Wins</th>
+                  <th class="col-winrate sortable" data-sort="winRate" data-i18n="table.winRate">Win Rate</th>
+                  <th class="col-streak sortable" data-sort="streak" data-i18n="table.streak">Streak</th>
+                  <th class="col-rating sortable active-sort" data-sort="rating" data-i18n="table.rating">Rating</th>
+                </tr>
+              </thead>
+              <tbody id="rankingsBody">
+                <!-- Populated dynamically by app.js -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="lb-footer">
+            <p class="lb-hint" data-i18n="rankings.clickHint">
+              Click any player to inspect their full stats, capicúas, and recent match form.
+            </p>
+            <div class="lb-count" id="resultsCount">Showing 16 players</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Modes Section -->
+    <section class="section modes-section" id="modes">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker" data-i18n="modesSection.kicker">Four Authentic Ways to Play</span>
+          <h2 class="section-title" data-i18n="modesSection.title">Choose Your Rules. Own the Table.</h2>
+          <p class="section-desc" data-i18n="modesSection.desc">
+            Every region plays dominoes with its own pride and strategy. Dominó Republic brings all four signature rulesets into one smooth cross-platform app.
+          </p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card">
+            <div class="mode-badge">🇩🇴</div>
+            <h3>República Dominicana</h3>
+            <p data-i18n="modesSection.rd">
+              Classic Dominican 2v2 tabletop energy. Fast turns, strategic passes, bonus points, and thrilling capicúa finishes.
+            </p>
+            <ul class="mode-tags">
+              <li>2v2 Teams</li>
+              <li>Capicúa</li>
+              <li>Ranked</li>
+            </ul>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-badge">🇵🇷</div>
+            <h3>Puerto Rico</h3>
+            <p data-i18n="modesSection.pr">
+              Authentic Boricua ruleset with tactical blocking, partner synergy, and high-stakes trancas down to the last pip.
+            </p>
+            <ul class="mode-tags">
+              <li>Boricua Rules</li>
+              <li>Tranca Strategy</li>
+              <li>Ranked</li>
+            </ul>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-badge">🌎</div>
+            <h3>Latino</h3>
+            <p data-i18n="modesSection.latino">
+              The beloved pan-Latin format uniting players from Miami to Bogotá, Caracas, Mexico City, and Madrid.
+            </p>
+            <ul class="mode-tags">
+              <li>Classic 28 Tiles</li>
+              <li>Global Tables</li>
+              <li>Ranked</li>
+            </ul>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-badge">⚡</div>
+            <h3 data-i18n="modesSection.soloTitle">Juego Individual</h3>
+            <p data-i18n="modesSection.solo">
+              Every player for themselves. Pure individual calculation with no partner to bail you out—win on your own reads.
+            </p>
+            <ul class="mode-tags">
+              <li>Free-for-All</li>
+              <li>Quick Matches</li>
+              <li>Solo Rank</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker" data-i18n="features.kicker">Built for Real Dominoes Fans</span>
+          <h2 class="section-title" data-i18n="features.title">Everything You Need at the Table</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🎙️</div>
+            <h3 data-i18n="features.f1Title">Live Voice &amp; Table Chat</h3>
+            <p data-i18n="features.f1Desc">Talk trash, celebrate a capicúa, and laugh with friends in real time using built-in voice and text chat.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3 data-i18n="features.f2Title">Custom Tiles &amp; Backgrounds</h3>
+            <p data-i18n="features.f2Desc">Unlock classic ivory, black-and-gold, royal blue, and vibrant purple domino sets plus custom table wallpapers.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔑</div>
+            <h3 data-i18n="features.f3Title">Private &amp; Public Rooms</h3>
+            <p data-i18n="features.f3Desc">Jump into instant matchmaking, host a public room, or create a private password-protected table for family night.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3 data-i18n="features.f4Title">iOS &amp; Android Cross-Play</h3>
+            <p data-i18n="features.f4Desc">No device barriers—invite friends on iPhone, iPad, or any Android phone to sit at the exact same table.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Screenshot Gallery -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker" data-i18n="gallery.kicker">Inside the App</span>
+          <h2 class="section-title" data-i18n="gallery.title">See Dominó Republic in Action</h2>
+          <p class="section-desc" data-i18n="gallery.desc">Click any screenshot to inspect the in-game table, custom tile shop, game modes, and multiplayer lobby.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-card" data-img="./assets/images/image003.png" data-caption="Play live 4-player matches with friends, voice chat, and score tracking.">
+            <div class="gallery-img-wrap">
+              <img src="./assets/images/image003.png" alt="4-player domino match in progress" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <strong data-i18n="gallery.c1Title">Play With Your Friends</strong>
+              <span data-i18n="gallery.c1Sub">4-player tables with voice &amp; chat</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-img="./assets/images/choose.png" data-caption="Personalize your domino tiles and table backgrounds in the in-app store.">
+            <div class="gallery-img-wrap">
+              <img src="./assets/images/choose.png" alt="In-game shop with custom domino colors and styles" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <strong data-i18n="gallery.c2Title">Choose Your Domino Style</strong>
+              <span data-i18n="gallery.c2Sub">Classic, gold, cobalt, purple &amp; more</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-img="./assets/images/image006.png" data-caption="Switch effortlessly between Latino, Individual, Dominican Republic, and Puerto Rico rules.">
+            <div class="gallery-img-wrap">
+              <img src="./assets/images/image006.png" alt="Game mode selection screen" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <strong data-i18n="gallery.c3Title">Pick Your Game Mode</strong>
+              <span data-i18n="gallery.c3Sub">RD, Puerto Rico, Latino &amp; Solo</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-img="./assets/images/multip.png" data-caption="Find random opponents via matchmaking, create public or private rooms, or join by room code.">
+            <div class="gallery-img-wrap">
+              <img src="./assets/images/multip.png" alt="Multiplayer lobby with matchmaking and private rooms" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <strong data-i18n="gallery.c4Title">Challenge Anyone Worldwide</strong>
+              <span data-i18n="gallery.c4Sub">Matchmaking, public &amp; private rooms</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Download CTA -->
+    <section class="section cta-section" id="download">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-content">
+            <span class="section-kicker" data-i18n="cta.kicker">Free Download</span>
+            <h2 data-i18n="cta.title">Ready to Claim the #1 Spot?</h2>
+            <p data-i18n="cta.desc">
+              Download Dominó Republic for free on iOS or Android, invite your crew, and start climbing the leaderboard tonight.
+            </p>
+            <div class="cta-buttons">
+              <a href="https://apps.apple.com/us/app/domino-republic/id1484277118?ls=1" target="_blank" rel="noopener noreferrer" class="store-btn store-btn-light">
+                <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+                </svg>
+                <span class="store-copy">
+                  <small data-i18n="store.iosSmall">Download on the</small>
+                  <strong>App Store</strong>
+                </span>
+              </a>
+
+              <a href="https://play.google.com/store/apps/details?id=com.SLH.DominoRepublic" target="_blank" rel="noopener noreferrer" class="store-btn store-btn-light">
+                <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                </svg>
+                <span class="store-copy">
+                  <small data-i18n="store.androidSmall">Get it on</small>
+                  <strong>Google Play</strong>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="cta-badge-art" aria-hidden="true">
+            <img src="./assets/images/mobile-logo.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <img src="./assets/images/mobile-logo.png" alt="Dominó Republic" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">Dominó <span>Republic</span></span>
+            <span class="brand-sub">SLH Apps</span>
+          </div>
+        </a>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          Bringing friends and family together over classic Caribbean dominoes on iOS and Android.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4 data-i18n="footer.game">Game</h4>
+          <a href="#rankings" data-i18n="nav.rankings">Global Rankings</a>
+          <a href="#modes" data-i18n="nav.modes">Game Modes</a>
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#gallery" data-i18n="nav.gallery">Screenshots</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.download">Download</h4>
+          <a href="https://apps.apple.com/us/app/domino-republic/id1484277118?ls=1" target="_blank" rel="noopener noreferrer">App Store (iOS)</a>
+          <a href="https://play.google.com/store/apps/details?id=com.SLH.DominoRepublic" target="_blank" rel="noopener noreferrer">Google Play (Android)</a>
+          <a href="https://www.instagram.com/slhapps/" target="_blank" rel="noopener noreferrer">Instagram @slhapps</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.legal">Support &amp; Legal</h4>
+          <button type="button" class="footer-modal-link" data-legal="privacy" data-i18n="footer.privacy">Privacy Policy</button>
+          <button type="button" class="footer-modal-link" data-legal="terms" data-i18n="footer.terms">Terms of Service</button>
+          <button type="button" class="footer-modal-link" data-legal="support" data-i18n="footer.support">Contact Support</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 SLH Apps. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <a href="https://www.instagram.com/slhapps/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="SLH Apps on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        @slhapps
+      </a>
+    </div>
+  </footer>
+
+  <!-- Player Detail Modal -->
+  <div class="modal-backdrop" id="playerModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalPlayerName">
+    <div class="modal-card player-modal-card">
+      <button type="button" class="modal-close" id="closePlayerModal" aria-label="Close modal">✕</button>
+      <div id="playerModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="modal-card lightbox-card">
+      <button type="button" class="modal-close" id="closeLightbox" aria-label="Close preview">✕</button>
+      <img id="lightboxImg" src="" alt="Dominó Republic screenshot" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Legal / Support Modal -->
+  <div class="modal-backdrop" id="legalModal" hidden role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="modal-card legal-modal-card">
+      <button type="button" class="modal-close" id="closeLegalModal" aria-label="Close modal">✕</button>
+      <h3 id="legalModalTitle"></h3>
+      <div id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
